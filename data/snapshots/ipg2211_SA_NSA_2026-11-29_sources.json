@@ -1,0 +1,23 @@
+{
+  "snapshot_date": "2026-11-29",
+  "last_observation": "2026-10-01",
+  "start_observation": "1985-01-01",
+  "n_months": 502,
+  "description": "Electric power generation, transmission, and distribution industrial production (NAICS 2211). IPG2211S is seasonally adjusted; IPG2211N is not. Not electric-and-gas utilities.",
+  "series": {
+    "IPG2211S": {
+      "label": "Seasonally adjusted (IPG2211S)",
+      "short": "SA",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=IPG2211S",
+      "series_page": "https://fred.stlouisfed.org/series/IPG2211S",
+      "title": "Industrial Production: Electric Power Generation, Transmission, and Distribution (NAICS 2211), Seasonally Adjusted"
+    },
+    "IPG2211N": {
+      "label": "Not seasonally adjusted (IPG2211N)",
+      "short": "NSA",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=IPG2211N",
+      "series_page": "https://fred.stlouisfed.org/series/IPG2211N",
+      "title": "Industrial Production: Electric Power Generation, Transmission, and Distribution (NAICS 2211), Not Seasonally Adjusted"
+    }
+  }
+}
