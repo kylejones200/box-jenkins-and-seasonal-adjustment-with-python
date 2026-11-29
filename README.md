@@ -4,6 +4,7 @@ Companion code for [Box-Jenkins and Seasonal Adjustment with Python](https://med
 
 Identifies and compares ARIMA models on FRED's electric power production index, seasonally adjusted (IPG2211S) and not adjusted (IPG2211N).
 
+- Notebook: [box_jenkins_fred_power.ipynb](box_jenkins_fred_power.ipynb)
 - Article text: [article.md](article.md)
 - Metrics and figures: [figures/shared_benchmark/](figures/shared_benchmark/)
 - Data: [data/snapshots/](data/snapshots/)
