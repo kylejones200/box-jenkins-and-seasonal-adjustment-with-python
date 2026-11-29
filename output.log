@@ -1,0 +1,49 @@
+Data: FRED snapshot of 2026-11-29
+IPG2211S (seasonally adjusted): 1985-01 to 2026-10, 502 months
+IPG2211N (not seasonally adjusted): 1985-01 to 2026-10, 502 months
+== Lag-12 autocorrelation of first differences ==
+IPG2211S (seasonally adjusted): -0.09
+IPG2211N (not seasonally adjusted): 0.91
+== AIC grid through the identification sample ==
+SA: (1,1,1)(0,1,1)[12] AIC 1285 | nonseasonal (1,1,1) AIC 1334 | difference 48.4
+NSA: (1,1,1)(0,1,1)[12] AIC 1412 | nonseasonal (1,1,1) AIC 2270 | difference 858.5
+  SA origin 2016-01 (1/115)
+  SA origin 2018-01 (25/115)
+  SA origin 2020-01 (49/115)
+  SA origin 2022-01 (73/115)
+  SA origin 2024-01 (97/115)
+  NSA origin 2016-01 (1/115)
+  NSA origin 2018-01 (25/115)
+  NSA origin 2020-01 (49/115)
+  NSA origin 2022-01 (73/115)
+  NSA origin 2024-01 (97/115)
+== Forecast test: 115 monthly origins ==
+MAE, IPG2211S (seasonally adjusted) (index points)
+         ARIMA  SARIMAX  BJ identified  BJ nonseasonal  Seasonal naïve  Last obs.
+horizon                                                                          
+1         1.76     1.77           1.78            1.76            2.82       2.01
+3         1.81     1.76           1.77            1.81            2.75       2.20
+6         1.99     1.86           1.85            1.99            2.80       2.39
+12        2.43     2.12           2.13            2.43            2.76       2.76
+MAE, IPG2211N (not seasonally adjusted) (index points)
+         ARIMA  SARIMAX  BJ identified  BJ nonseasonal  Seasonal naïve  Last obs.
+horizon                                                                          
+1         6.78     2.12           2.12            6.78            2.83       8.06
+3        17.45     2.19           2.19           17.46            2.75      15.67
+6        12.30     2.28           2.28           12.30            2.79      10.99
+12        6.67     2.36           2.36            6.68            2.74       2.74
+Model warnings during the test: ConvergenceWarning x 2
+== MAE gain from seasonal terms at 12 months (index points) ==
+SA: SARIMAX vs ARIMA 0.31 | BJ identified vs BJ nonseasonal 0.30
+NSA: SARIMAX vs ARIMA 4.31 | BJ identified vs BJ nonseasonal 4.32
+Saved: figures/shared_benchmark/classical_retrospective_metrics.csv
+Saved: figures/shared_benchmark/classical_mae_summary.csv
+Saved: figures/shared_benchmark/horizon3_target_month_counts.csv
+Saved: figures/shared_benchmark/aic_grid_SA.csv
+Saved: figures/shared_benchmark/aic_grid_NSA.csv
+Saved: figures/shared_benchmark/publish_highlights.json
+Saved: figures/shared_benchmark/acf_lag12_sa_vs_nsa.png
+Saved: figures/shared_benchmark/acf_diff_sa_vs_nsa.png
+Saved: figures/shared_benchmark/classical_mae_12m.png
+Saved: figures/shared_benchmark/classical_mae_SA.png
+Saved: figures/shared_benchmark/classical_mae_NSA.png
