@@ -1,4 +1,40 @@
-.venv/
+# Python
 __pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
 .ipynb_checkpoints/
+
+# Node
+node_modules/
+.env
+.env.local
+
+# macOS
 .DS_Store
+
+# Editors
+.vscode/
+.idea/
+*.swp
+# Secrets
+.env.*
+!.env.example
+credentials.json
+secrets.json
+service-account*.json
+*.pem
+*.key
+# macOS metadata on external volumes
+._*
+.AppleDouble
+# Backup files (may contain secrets)
+*.bak
+
+# Results of --live runs
+/live/
